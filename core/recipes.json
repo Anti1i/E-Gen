@@ -1,0 +1,9 @@
+{
+  "Cora": {"split": [0.2, 0.4, 0.4], "models": ["slow", "regular"], "coeff": [0, 0.35, 0, 1.0], "single": ["standard"]},
+  "CiteSeer": {"split": [0.2, 0.4, 0.4], "models": ["regular"], "coeff": [0, 0.7, 0, 1.0]},
+  "PubMed": {"split": [0.2, 0.4, 0.4], "models": ["default"], "coeff": [0.2, 0.35, 1, 1.0]},
+  "CS": {"split": [0.2, 0.4, 0.4], "models": ["default"], "coeff": [0, 0.35, 0, 1.0]},
+  "Physics": {"split": [0.2, 0.4, 0.4], "models": ["default"], "coeff": [0, 0.7, 0, 1.0]},
+  "Chameleon": {"split": [0.48, 0.32, 0.2], "models": ["default"], "coeff": [2.5, 0, 0, 1.0]},
+  "Squirrel": {"split": [0.48, 0.32, 0.2], "models": ["default"], "coeff": [2.5, 0, 0, 0.0]}
+}
