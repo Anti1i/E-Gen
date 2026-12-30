@@ -9,6 +9,7 @@ venv/
 .ruff_cache/
 core/raw_data/
 runs/
+/results/
 *.log
 *.pt
 *.pth
